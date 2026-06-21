@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interview Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<h2>Interview Evaluation Report</h2>
+
+<div class="report-box">
+    <p><strong>Verbal Score:</strong> {{ report.verbal_score }}</p>
+    <p><strong>Non-Verbal Score:</strong> {{ report.non_verbal_score }}</p>
+    <p><strong>Confidence Score:</strong> {{ report.confidence_score }}</p>
+
+    <h3>Strengths</h3>
+    <ul>
+        {% for s in report.strengths %}
+        <li>{{ s }}</li>
+        {% endfor %}
+    </ul>
+
+    <h3>Improvements</h3>
+    <ul>
+        {% for i in report.improvements %}
+        <li>{{ i }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+<a href="/" class="btn">Back to Home</a>
+
+</body>
+</html>

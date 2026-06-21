@@ -1,0 +1,67 @@
+autonomous-interview-evaluator/
+│
+├── backend/
+│   ├── app.py                      # Flask app entry point
+│   ├── config.py                   # App & model configurations
+│   ├── requirements.txt
+│
+│   ├── api/
+│   │   ├── interview_routes.py     # Start interview, next question
+│   │   ├── audio_routes.py         # Audio upload & STT
+│   │   ├── video_routes.py         # Video frame upload
+│   │   └── feedback_routes.py      # Final evaluation response
+│
+│   ├── modules/
+│   │
+│   │   ├── interview_engine/
+│   │   │   ├── question_bank.json  # Interview questions
+│   │   │   ├── question_selector.py# Adaptive logic
+│   │   │   └── resume_parser.py    # Resume keyword extraction
+│   │
+│   │   ├── audio_processing/
+│   │   │   └── speech_to_text.py   # Whisper / SpeechRecognition
+│   │
+│   │   ├── nlp_analysis.py         # Grammar, similarity, vocabulary
+│   │
+│   │   ├── vision_analysis/
+│   │   │   ├── face_detection.py   # Face presence detection
+│   │   │   ├── eye_contact.py      # Eye gaze estimation
+│   │   │   └── emotion_detection.py# Basic emotion inference
+│   │
+│   │   ├── fusion_engine.py        # Combine NLP + Audio + Vision scores
+│   │
+│   │   └── report_builder.py       # Final score + feedback text
+│
+│   ├── database/
+│   │   ├── interview.db            # SQLite DB
+│   │   └── schema.sql              # Tables (users, scores)
+│
+│   └── utils/
+│       ├── logger.py               # Logging
+│       ├── constants.py            # Thresholds, labels
+│       └── helpers.py              # Common functions
+│
+├── frontend/
+│   ├── templates/
+│   │   ├── index.html              # Landing page
+│   │   ├── interview.html          # Interview UI
+│   │   └── results.html            # Evaluation results
+│   │
+│   └── static/
+│       ├── css/
+│       │   └── style.css
+│       ├── js/
+│       │   ├── interview.js        # Interview flow
+│       │   ├── audio.js            # Audio recording
+│       │   └── camera.js           # Webcam capture
+│       └── assets/
+│
+├── data/
+│   └── resumes/                    # Uploaded resumes
+│
+├── tests/
+│   └── test_api.py                 # API sanity test
+│
+├── .env
+├── .gitignore
+└── run.sh

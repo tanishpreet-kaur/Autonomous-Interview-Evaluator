@@ -1,0 +1,18 @@
+# Web Framework
+Flask==3.0.0
+flask-cors==4.0.0
+
+# Computer Vision
+opencv-python==4.9.0.80
+numpy==1.26.4
+
+# NLP & ML
+scikit-learn==1.4.0
+
+# Speech Processing
+openai-whisper==20231117
+SpeechRecognition==3.10.0
+pydub==0.25.1
+
+# Utilities
+python-dotenv==1.0.1

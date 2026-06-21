@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background: #1f2933;
+    color: white;
+    padding: 20px;
+}
+
+h2 {
+    margin-top: 20px;
+}
+
+.center {
+    margin-top: 100px;
+}
+
+.btn {
+    background: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.interview-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+video {
+    width: 400px;
+    height: 300px;
+    border: 2px solid #333;
+    margin: 10px;
+}
+
+.controls button {
+    margin: 5px;
+    padding: 10px;
+}
+
+.report-box {
+    background: white;
+    width: 50%;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+}
